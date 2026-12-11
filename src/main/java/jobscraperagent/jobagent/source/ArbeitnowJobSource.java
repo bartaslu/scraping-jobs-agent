@@ -36,7 +36,7 @@ public class ArbeitnowJobSource implements JobSource {
 
         while(page <= maxPages){
             JsonNode response = restClient.get()
-                    .uri("/api/job-board-api?page=1")
+                    .uri("/api/job-board-api?page={page}", page)
                     .retrieve()
                     .body(JsonNode.class);
 
