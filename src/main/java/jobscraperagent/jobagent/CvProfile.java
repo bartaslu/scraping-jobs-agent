@@ -14,6 +14,8 @@ public class CvProfile {
     @Column(nullable = false, columnDefinition = "TEXT")
     private String notes;
 
+    protected CvProfile(){}
+
     CvProfile(String notes){
         this.id = PROFILE_ID;
         this.notes = notes;
