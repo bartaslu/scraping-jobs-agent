@@ -19,15 +19,16 @@ public class Job {
     @Column(nullable = false)
     private String source;
     private String externalId;
-    @Column(nullable = false)
+    @Column(nullable = false, columnDefinition = "TEXT")
     private String title;
-    @Column(nullable = false)
+    @Column(nullable = false, columnDefinition = "TEXT")
     private String company;
-    @Column(nullable = false)
+    @Column(nullable = false, columnDefinition = "TEXT")
     private String companyUrl;
+    @Column(columnDefinition = "TEXT")
     private String location;
     private String remoteType;
-    @Column(nullable = false)
+    @Column(nullable = false, columnDefinition = "TEXT")
     private String postingUrl;
     @Column(columnDefinition = "TEXT")
     private String description;
