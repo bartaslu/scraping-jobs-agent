@@ -18,3 +18,18 @@ POST http://localhost:8080/api/workflow/run
 
 ### Send test email
 POST http://localhost:8080/api/email/test
+
+### Questions to answer for cover letters
+GET http://localhost:8080/api/cover-letter/questions
+
+### Save your answers (once)
+PUT http://localhost:8080/api/cover-letter/answers
+Content-Type: text/plain
+
+My name is ...
+
+### Generate a cover letter
+POST http://localhost:8080/api/cover-letter
+Content-Type: application/json
+
+{"url": "https://example.com/jobs/123"}
