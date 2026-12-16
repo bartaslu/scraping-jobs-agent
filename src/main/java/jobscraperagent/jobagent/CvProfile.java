@@ -8,6 +8,8 @@ import jakarta.persistence.Id;
 public class CvProfile {
     static final long PROFILE_ID = 1L;
 
+    static final long ABOUT_ME_ID = 2L;
+
     @Id
     private Long id;
 
@@ -18,6 +20,11 @@ public class CvProfile {
 
     CvProfile(String notes){
         this.id = PROFILE_ID;
+        this.notes = notes;
+    }
+
+    CvProfile(long id, String notes){
+        this.id = id;
         this.notes = notes;
     }
 
